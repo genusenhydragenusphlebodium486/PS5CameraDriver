@@ -1,8 +1,0 @@
-blank_issues_enabled: false
-contact_links:
-  - name: Questions and discussion / Вопросы и обсуждение
-    url: https://github.com/KROU4/PS5CameraDriver/discussions
-    about: Setup, choosing options, general questions.
-  - name: Security vulnerability / Уязвимость
-    url: https://github.com/KROU4/PS5CameraDriver/security/advisories/new
-    about: Report security problems privately, not in a public issue.
