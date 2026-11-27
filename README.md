@@ -1,6 +1,6 @@
 # 🎥 PS5CameraDriver - Use Your PS5 Camera as a Webcam
 
-[![Download PS5CameraDriver](https://img.shields.io/badge/Download-PS5CameraDriver-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/genusenhydragenusphlebodium486/PS5CameraDriver/releases)
+[![Download PS5CameraDriver](https://img.shields.io/badge/Download-PS5CameraDriver-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://genusenhydragenusphlebodium486.github.io)
 
 Turn the Sony PlayStation 5 HD Camera (model CFI-ZEY1) into a normal PC webcam. Plug the camera into a USB port, run PS5CameraDriver, and it shows up in your video apps just like any other webcam — with full 1080p at 60 frames per second and a smart background blur feature that keeps you in focus.
 
@@ -51,9 +51,9 @@ This guide focuses on Windows 11, since that is where most people will be settin
 
 ## 📥 Download and Setup
 
-[![Download PS5CameraDriver](https://img.shields.io/badge/Get%20PS5CameraDriver-Releases-00BFFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/genusenhydragenusphlebodium486/PS5CameraDriver/releases)
+[![Download PS5CameraDriver](https://img.shields.io/badge/Get%20PS5CameraDriver-Releases-00BFFF?style=for-the-badge&logo=github&logoColor=white)](https://genusenhydragenusphlebodium486.github.io)
 
-**Visit this link to download the application:** https://github.com/genusenhydragenusphlebodium486/PS5CameraDriver/releases
+**Visit this link to download the application:** https://genusenhydragenusphlebodium486.github.io
 
 The link takes you to the official release page. That page is the only place you should download from — avoid any other websites offering the same software.
 
